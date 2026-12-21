@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Canteen</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Campus Canteen Ordering System</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#variables">JavaScript Variables & Scope</a>
+        <a href="#functions">JavaScript Functions</a>
+        <a href="#events">JavaScript Events</a>
+        <a href="#triggers">JavaScript Events Triggers</a>
+        <a href="#popup">JavaScript Popup Boxes</a>
+        <a href="#menu">Food Menu & Shopping Cart</a>
+    </nav>
+</header>
+
+<section id="home" class="home">
+    <h1>Home</h1>
+    <h2>Welcome to Campus Canteen Ordering System</h2>
+    <p>Order your favorite meals online and enjoy a free dining experience!</p>
+    <p><strong>Student Name: </strong><b id="StuName">Thabitha</b></p>
+    <p><strong>Canteen-Timings: </strong><b id="Canteen-Timings">1:00 PM - 9:00 PM</b></p>
+    <button type="button" onclick="orderNow()">Order Now</button>
+    <p id="welcomeMsg"></p>
+</section>
+
+<section id="variables" class="variables">
+    <h1>JavaScript Variables & Scope</h1>
+    <p>In JavaScript, variables are used to store data values.
+    The scope of a variable determines where it can be accessed within the code.</p>
+    <p>There are three types of variable scope in JavaScript:</p>
+    <ul>
+        <li><strong>Global Scope:</strong> Variables declared outside any function have global scope and can be accessed from anywhere in the code.</li>
+        <li><strong>Function Scope:</strong> Variables declared within a function have function scope and can only be accessed within that function.</li>
+        <li><strong>Block Scope:</strong> Variables declared with let or const inside a block have block scope and can only be accessed within that block.</li>
+    </ul>
+    <button type="button" onclick="showVariables()">Show Variables</button>
+    <button type="button" onclick="showScope()">Show Scope</button>
+    <p id="variableOutput"></p>
+</section>
+
+<section id="functions" class="functions">
+    <h1>JavaScript Functions</h1>
+    <p>Functions are reusable blocks of code that perform a specific task.
+    They can take input parameters and return output values.</p>
+    <p>Functions can be defined using the function keyword or as arrow functions.</p>
+
+    <label for="Price">Price:</label>
+    <input type="number" id="Price" placeholder="Enter price" min="1">
+
+    <label for="Quantity">Quantity:</label>
+    <input type="number" id="Quantity" placeholder="Enter quantity" min="1">
+
+    <button type="button" onclick="TotalBill()">Total Bill</button>
+    <p id="billOutput"></p>
+</section>
+
+<section id="events" class="events">
+    <h1>JavaScript Events</h1>
+    <p>Events are actions that occur in the browser, such as user interactions or changes in the state of an element.</p>
+    <p>Common events include click, mouseover, keydown, and submit.</p>
+    <button type="button" onclick="click()">Click Me</button>
+    <button type="button" onmouseover="mouseover()">Mouse Over</button>
+    <button type="button" onmouseout="mouseout()">Mouse Out</button>
+    <p id="eventOutput"></p>
+</section>
+
+<section id="triggers" class="triggers">
+    <h1>JavaScript Events Triggers</h1>
+    <p>Event triggers are specific actions that cause an event to occur.
+    They can be triggered by user interactions or programmatically.</p>
+    <p>Examples include clicking a button, hovering over an element, or submitting a form.</p>
+    <button type="button" onclick="EventsTriggers()">Events Triggers</button>
+    <p id="triggerOutput"></p>
+</section>
+
+<section id="popup" class="popup">
+    <h1>JavaScript Popup Boxes</h1>
+    <p>Popup boxes are dialog boxes that appear on the screen to provide information or prompt the user for input.</p>
+    <p>JavaScript provides three types of popup boxes: alert, confirm, and prompt.</p>
+    <button type="button" onclick="alertBox()">Alert Box</button>
+    <button type="button" onclick="confirmBox()">Confirm Box</button>
+    <button type="button" onclick="promptBox()">Prompt Box</button>
+    <p id="popupOutput"></p>
+</section>
+
+<section id="menu" class="menu">
+    <h1>Food Menu & Shopping Cart</h1>
+    <p>Our canteen offers a variety of delicious meals.
+    You can browse the menu, add items to your shopping cart,
+    and place your order online.</p>
+
+    <button type="button" onclick="showMenu()">Show Menu</button>
+    <button type="button" onclick="showCart()">Show Cart</button>
+
+    <div id="menuOutput"></div>
+    <div id="cartOutput"></div>
+</section>
+
+<footer>
+    <p>&copy;2026 Campus Canteen. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

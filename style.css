@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3e8ff;
+    color: #4c1d95;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #4c1d95;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 10px 15px;
+}
+
+nav a:hover {
+    background-color: #f0abfc;
+    color: #4c1d95;
+    border-radius: 5px;
+}
+
+section {
+    padding: 20px;
+    margin: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(76,29,149,0.15);
+    scroll-margin-top: 15px;
+}
+
+section h1 {
+    color: #6d28d9;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+section h2 {
+    color: #c026d3;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+section p {
+    margin: 12px 0;
+    color: #333;
+}
+
+ul {
+    padding-left: 30px;
+}
+
+ul li {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+button {
+    background-color: #7c3aed;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c026d3;
+}
+
+input {
+    width: 100%;
+    font-size: 15px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.home {
+    background-color: #ede9fe;
+}
+
+#welcomeMsg {
+    font-weight: bold;
+    color: #6d28d9;
+}
+
+#menuOutput, #cartOutput {
+    margin-top: 20px;
+}
+
+.food-item {
+    background-color: #f3e8ff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.food-item h3 {
+    color: #6d28d9;
+}
+
+#billOutput, #variableOutput,
+#eventOutput, #triggerOutput, #popupOutput {
+    color: #6d28d9;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+footer {
+    background-color: #4c1d95;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+footer p {
+    color: white;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+}
