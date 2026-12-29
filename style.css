@@ -13,10 +13,10 @@ header{
     background-color:#4c1d95;
     color:white;
     text-align:center;
-    padding:25px;
+    padding:30px;
 }
 header h1{
-    font-size:40px;
+    font-size:45px;
 }
 nav{
     display:flex;

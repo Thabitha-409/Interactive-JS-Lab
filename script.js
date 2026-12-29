@@ -17,7 +17,10 @@ const menuItems=[
     {id:14,name:"Water Bottle",price:20},
     {id:15,name:"Cold Drink",price:30},
     {id:16,name:"Ice Cream",price:40},
-    {id:17,name:"Chips",price:20}
+    {id:17,name:"Chips",price:20},
+    {id:18,name:"cool cake",price:40},
+    {id:19,name:"Egg Roll",price:20},
+    {id:20,name:"Samosa",price:20}
 ];
 document.addEventListener("DOMContentLoaded",function(){
     startTypewriter();
