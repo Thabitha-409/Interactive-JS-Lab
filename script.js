@@ -204,17 +204,17 @@ if(typeof VanillaTilt!=="undefined"){
 VanillaTilt.init(
 document.querySelectorAll("#menuOutput .food-item"),
 {
-    max:12,
-    speed:400,
+    max:13,
+    speed:390,
     glare:true,
-    "max-glare":0.2
+    "max-glare":0.3
 }
 );
 }
 }
 function addToCart(id){
 let item=menuItems.find(function(food){
-return food.id===id;
+    return food.id===id;
 });
 if(item){
     cart.push(item);
